@@ -1,0 +1,2 @@
+For the assignments I used lists to get items and calculate results. I ran it through validation so I can check for user inputs.
+I was able to open files and read them to make a chart using Matplotlib.
